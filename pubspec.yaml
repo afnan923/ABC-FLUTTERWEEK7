@@ -84,7 +84,6 @@ flutter:
         - asset: assets/fonts/roboto/RobotoMono-Regular.ttf
         - asset: assets/fonts/roboto/RobotoMono-Italic.ttf
           weight: 700
-          uses-material-design: true
   #
   # For details regarding fonts from package dependencies,
   # see https://flutter.dev/to/font-from-package
