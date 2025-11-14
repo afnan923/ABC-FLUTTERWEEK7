@@ -78,6 +78,7 @@ flutter:
       fonts:
         - asset: assets/fonts/raleway/Raleway-Regular.ttf
         - asset: assets/fonts/raleway/Raleway-Italic.ttf
+          weight: 400
           style: italic
     - family: RobotoMono
       fonts:
